@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Приглашение — День энергетика и Новый год</title>
+  <meta name="description" content="Приглашение на мероприятие, посвящённое Дню энергетика и Новому году. Северодвинск, банкетный зал «Самовар».">
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <h1 class="visually-hidden">Приглашение на День энергетика и Новый год</h1>
+
+  <header class="hero">
+    <img class="hero__banner" src="img/banner.jpg" alt="Баннер: Туляй, русская душа! С Днём энергетика и Новым 2027 годом">
+  </header>
+
+<section class="music-prompt container">
+  <button class="music-prompt__btn js-music-btn" data-scroll="intro"
+          aria-label="Включить музыку" title="Включить музыку">
+    <span class="music-prompt__icon" aria-hidden="true">
+      <svg class="icon icon--on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+      <svg class="icon icon--off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+    </span>
+    <span class="music-prompt__body">
+      <span class="music-prompt__kicker">Настройтесь на праздник</span>
+      <span class="music-prompt__title">
+        <span class="when-off">Включить новогоднюю музыку</span>
+        <span class="when-on">Музыка играет — выключить</span>
+      </span>
+    </span>
+    <span class="music-prompt__arrow" aria-hidden="true">↓</span>
+  </button>
+</section>
+
+  <section class="intro container" id="intro">
+    <p class="kicker">Приглашение</p>
+    <p class="lead">С большой радостью приглашаем вас на мероприятие, посвящённое празднованию Дня энергетика и Нового года!</p>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>День энергетика</span><span>✦</span><span>Новый год</span><span>✦</span><span>Северодвинск</span><span>✦</span>
+      <span>День энергетика</span><span>✦</span><span>Новый год</span><span>✦</span><span>Северодвинск</span><span>✦</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="row reveal" id="when">
+      <div class="row__label">
+        <span class="row__num">01</span>
+        <span class="row__name">Когда</span>
+      </div>
+      <div class="row__content">
+  <h2>25 декабря</h2>
+  <p class="dim small">[Время уточняется]</p>
+</div>
+    </section>
+
+    <section class="row reveal" id="program">
+      <div class="row__label">
+        <span class="row__num">02</span>
+        <span class="row__name">Программа</span>
+      </div>
+      <div class="row__content">
+        <h2>Тайминг вечера</h2>
+        <ul class="timeline">
+          <li><span class="t">[18:00]</span><span>Сбор гостей</span></li>
+          <li><span class="t">[18:30]</span><span>Торжественное открытие</span></li>
+          <li><span class="t">[19:00]</span><span>Банкет</span></li>
+          <li><span class="t">[20:30]</span><span>Развлекательная программа</span></li>
+          <li><span class="t">[22:00]</span><span>Танцы</span></li>
+          <li><span class="t">[23:55]</span><span>Новогодний отсчёт</span></li>
+        </ul>
+        <p class="dim small">[Тайминг уточняется]</p>
+      </div>
+    </section>
+
+    <section class="row reveal" id="place">
+      <div class="row__label">
+        <span class="row__num">03</span>
+        <span class="row__name">Место</span>
+      </div>
+      <div class="row__content">
+        <h2>Банкетный зал<br>«Самовар»</h2>
+        <p>ул. Железнодорожная, 31А, Северодвинск</p>
+        <a class="btn" href="https://2gis.ru/severodvinsk/firm/70000001056375879" target="_blank" rel="noopener">
+          Открыть на карте
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="row reveal" id="dresscode">
+      <div class="row__label">
+        <span class="row__num">04</span>
+        <span class="row__name">Дресс-код</span>
+      </div>
+      <div class="row__content">
+        <h2>Особая атмосфера</h2>
+        <p>Мы очень хотим создать на празднике особую атмосферу, поэтому будем бесконечно рады, если в своих нарядах вы поддержите стиль с приложенных картинок. Не обязательно повторять образы точь-в-точь — достаточно уловить общее настроение, цветовую гамму или добавить пару характерных деталей. Давайте сделаем этот вечер запоминающимся!</p>
+        <div class="gallery" id="dresscode-gallery">
+          <button class="gallery__item" data-img="img/dress-1.jpg" aria-label="Открыть фото 1"><img src="img/dress-1.jpg" alt="Пример дресс-кода 1" loading="lazy"></button>
+          <button class="gallery__item" data-img="img/dress-2.jpg" aria-label="Открыть фото 2"><img src="img/dress-2.jpg" alt="Пример дресс-кода 2" loading="lazy"></button>
+          <button class="gallery__item" data-img="img/dress-3.jpg" aria-label="Открыть фото 3"><img src="img/dress-3.jpg" alt="Пример дресс-кода 3" loading="lazy"></button>
+          <button class="gallery__item" data-img="img/dress-4.jpg" aria-label="Открыть фото 4"><img src="img/dress-4.jpg" alt="Пример дресс-кода 4" loading="lazy"></button>
+          <button class="gallery__item" data-img="img/dress-5.jpg" aria-label="Открыть фото 5"><img src="img/dress-5.jpg" alt="Пример дресс-кода 5" loading="lazy"></button>
+          <button class="gallery__item" data-img="img/dress-6.jpg" aria-label="Открыть фото 6"><img src="img/dress-6.jpg" alt="Пример дресс-кода 6" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="row reveal" id="contacts">
+      <div class="row__label">
+        <span class="row__num">05</span>
+        <span class="row__name">Контакты</span>
+      </div>
+      <div class="row__content">
+        <h2>Организатор</h2>
+        <p>Зазулина Наталья</p>
+        <a class="phone" href="tel:+78184533170">8 (8184) 53-31-70</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <span>Ждём вас!</span>
+      <span>День энергетика · Новый год 2027</span>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Закрыть">✕</button>
+    <img class="lightbox__img" id="lightbox-img" src="" alt="">
+  </div>
+
+  <button class="music-btn js-music-btn" id="music-btn" aria-label="Включить музыку" title="Включить музыку">
+    <svg class="icon icon--on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+    <svg class="icon icon--off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+
+  <audio id="bg-music" src="audio/music.mp3" loop preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
